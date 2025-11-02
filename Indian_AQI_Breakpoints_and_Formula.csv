@@ -1,0 +1,37 @@
+Pollutant,C_low,C_high,I_low,I_high,Category,Health_Impact
+PM2.5,0.0,30,0,50,Good,Minimal or no impact on health.
+PM2.5,31.0,60,51,100,Satisfactory,Minor breathing discomfort to sensitive people.
+PM2.5,61.0,90,101,200,Moderate,Breathing discomfort to children and elderly.
+PM2.5,91.0,120,201,300,Poor,Respiratory illness on prolonged exposure.
+PM2.5,121.0,250,301,400,Very Poor,Respiratory illness even on short exposure.
+PM2.5,251.0,500,401,500,Severe,Affects healthy people and seriously impacts those with diseases.
+PM10,0.0,50,0,50,Good,Minimal or no impact on health.
+PM10,51.0,100,51,100,Satisfactory,Minor breathing discomfort to sensitive people.
+PM10,101.0,250,101,200,Moderate,Breathing discomfort to children and elderly.
+PM10,251.0,350,201,300,Poor,Respiratory illness on prolonged exposure.
+PM10,351.0,430,301,400,Very Poor,Respiratory illness even on short exposure.
+PM10,431.0,600,401,500,Severe,Affects healthy people and seriously impacts those with diseases.
+NO2,0.0,40,0,50,Good,No health implications.
+NO2,41.0,80,51,100,Satisfactory,Minor irritation to sensitive individuals.
+NO2,81.0,180,101,200,Moderate,May cause discomfort to people with lung diseases.
+NO2,181.0,280,201,300,Poor,Prolonged exposure may cause breathing problems.
+NO2,281.0,400,301,400,Very Poor,Serious respiratory effects on exposure.
+NO2,401.0,1000,401,500,Severe,Affects healthy people and severely impacts sensitive groups.
+SO2,0.0,40,0,50,Good,No health implications.
+SO2,41.0,80,51,100,Satisfactory,Minor irritation to eyes and throat.
+SO2,81.0,380,101,200,Moderate,Breathing discomfort on prolonged exposure.
+SO2,381.0,800,201,300,Poor,Respiratory illness on long exposure.
+SO2,801.0,1600,301,400,Very Poor,Serious health impacts after short exposure.
+SO2,1601.0,2620,401,500,Severe,Affects healthy people and severely impacts those with diseases.
+CO,0.0,1,0,50,Good,No health implications.
+CO,1.1,2,51,100,Satisfactory,May cause mild discomfort to sensitive people.
+CO,2.1,10,101,200,Moderate,Breathing discomfort to heart patients.
+CO,10.1,17,201,300,Poor,May cause chest pain and discomfort on exposure.
+CO,17.1,34,301,400,Very Poor,Serious health effects on prolonged exposure.
+CO,34.1,50,401,500,Severe,Can cause harmful effects to everyone.
+O3,0.0,50,0,50,Good,No health implications.
+O3,51.0,100,51,100,Satisfactory,Slight irritation to sensitive individuals.
+O3,101.0,168,101,200,Moderate,Breathing discomfort on prolonged exposure.
+O3,169.0,208,201,300,Poor,Respiratory illness on prolonged exposure.
+O3,209.0,748,301,400,Very Poor,Serious respiratory effects on exposure.
+O3,749.0,1200,401,500,Severe,Affects healthy people and seriously impacts sensitive groups.
